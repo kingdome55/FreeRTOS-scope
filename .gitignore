@@ -1,0 +1,29 @@
+# Build output
+Debug/
+Release/
+*.o
+*.elf
+*.map
+*.list
+*.su
+*.cyclo
+*.d
+*.bin
+*.hex
+
+# Keil / other toolchains
+Objects/
+Listings/
+*.uvoptx
+*.uvguix.*
+
+# Editor / OS
+.vscode/
+*.swp
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# 注意：App/Drivers/lcd.a 与 lcd_tool.exe 为构建必需，不忽略
