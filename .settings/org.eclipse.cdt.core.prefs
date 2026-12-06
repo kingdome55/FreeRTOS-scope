@@ -1,0 +1,6 @@
+eclipse.preferences.version=1
+indexer/indexerId=org.eclipse.cdt.core.fastIndexer
+indexer/indexAllFiles=true
+indexer/indexOnOpen=true
+indexer/useHeuristicIncludeResolution=true
+indexer/skipImplicitReferences=false
